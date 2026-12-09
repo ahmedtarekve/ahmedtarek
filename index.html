@@ -21,7 +21,7 @@
     <meta name="twitter:image" content="https://ahmedtarekve.online/og-image.png">
     <meta name="twitter:image:alt" content="Ahmed Tarek, retention-driven video editor and content creator">
     <link rel="icon" type="image/png" href="favicon.png">
-    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="style.css?v=4">
     <link rel="stylesheet" href="chat.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -39,9 +39,14 @@
             <li><a href="#testimonials">Reviews</a></li>
         </ul>
         <div class="nav-actions">
-            <a href="https://wa.me/1ahmedtarek1?s=p" target="_blank" rel="noopener" class="nav-wa" aria-label="Chat on WhatsApp">
-                <i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp
-            </a>
+            <div class="nav-socials">
+                <a href="https://wa.me/1ahmedtarek1?s=p" target="_blank" rel="noopener" class="nav-icon" aria-label="Chat on WhatsApp" title="WhatsApp">
+                    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                </a>
+                <a class="nav-icon tg-pending" role="link" aria-disabled="true" aria-label="Telegram (link coming soon)" title="Telegram (link coming soon)">
+                    <i class="fab fa-telegram" aria-hidden="true"></i>
+                </a>
+            </div>
             <a href="order.html" class="btn-primary nav-btn">Get a Quote</a>
             <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
                 <i class="fas fa-bars"></i>
@@ -56,6 +61,7 @@
             <a href="#testimonials">Reviews</a>
             <a href="order.html">Get a Quote</a>
             <a href="https://wa.me/1ahmedtarek1?s=p" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="tg-pending" role="link" aria-disabled="true">Telegram</a>
         </div>
     </nav>
 
@@ -583,9 +589,14 @@
                     <a href="mailto:admin@ahmedtarekve.online">
                         <i class="fas fa-envelope"></i> admin@ahmedtarekve.online
                     </a>
-                    <a href="https://wa.me/1ahmedtarek1?s=p" target="_blank" rel="noopener" class="wa-cta">
-                        <i class="fab fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp
-                    </a>
+                    <div class="cta-socials">
+                        <a href="https://wa.me/1ahmedtarek1?s=p" target="_blank" rel="noopener" class="cta-icon" aria-label="Chat on WhatsApp" title="WhatsApp">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                        </a>
+                        <a class="cta-icon tg-pending" role="link" aria-disabled="true" aria-label="Telegram (link coming soon)" title="Telegram (link coming soon)">
+                            <i class="fab fa-telegram" aria-hidden="true"></i>
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -612,6 +623,10 @@
                 <!-- WhatsApp -->
                 <a href="https://wa.me/1ahmedtarek1?s=p" target="_blank" rel="noopener" class="social-icon" aria-label="Chat on WhatsApp">
                     <i class="fab fa-whatsapp"></i>
+                </a>
+                <!-- Telegram (link pending) -->
+                <a class="social-icon tg-pending" role="link" aria-disabled="true" aria-label="Telegram (link coming soon)" title="Telegram (link coming soon)">
+                    <i class="fab fa-telegram"></i>
                 </a>
             </div>
             

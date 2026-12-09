@@ -1790,44 +1790,99 @@ input[type="number"] {
 }
 
 /* ---- WhatsApp CTA ---- */
-.nav-wa,
-.wa-cta {
-    display: inline-flex;
+.nav-socials {
+    display: flex;
     align-items: center;
     gap: 8px;
-    padding: 10px 18px;
-    border-radius: 50px;
+}
+
+.nav-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
     border: 1px solid rgba(37, 211, 102, 0.45);
     background: rgba(37, 211, 102, 0.1);
     color: #25d366;
-    font-weight: 600;
-    font-size: 0.9rem;
-    white-space: nowrap;
+    font-size: 1.05rem;
+    line-height: 1;
     transition: 0.3s;
 }
 
-.nav-wa:hover,
-.wa-cta:hover {
+.nav-icon:hover {
     background: rgba(37, 211, 102, 0.2);
     border-color: #25d366;
-    color: #25d366;
 }
 
-.wa-cta {
-    font-size: 1rem;
-    padding: 12px 22px;
+.cta-socials {
+    display: flex;
+    align-items: center;
+    gap: 10px;
     margin-top: 4px;
 }
 
-.nav-wa[hidden],
-.wa-cta[hidden],
+.cta-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 1px solid rgba(37, 211, 102, 0.45);
+    background: rgba(37, 211, 102, 0.1);
+    color: #25d366;
+    font-size: 1.25rem;
+    line-height: 1;
+    transition: 0.3s;
+}
+
+.cta-icon:hover {
+    background: rgba(37, 211, 102, 0.2);
+    border-color: #25d366;
+}
+
+/* Telegram slot: styled and in place, waiting for the username to be filled in */
+.nav-icon.tg-pending,
+.cta-icon.tg-pending {
+    border-color: rgba(41, 171, 226, 0.4);
+    background: rgba(41, 171, 226, 0.1);
+    color: #29abe2;
+    cursor: default;
+}
+
+.nav-icon.tg-pending:hover,
+.cta-icon.tg-pending:hover {
+    border-color: rgba(41, 171, 226, 0.4);
+    background: rgba(41, 171, 226, 0.1);
+}
+
+.social-icon.tg-pending {
+    color: #29abe2;
+    cursor: default;
+}
+
+.mobile-menu a.tg-pending {
+    opacity: 0.55;
+    cursor: default;
+}
+
+.nav-icon[hidden],
+.cta-icon[hidden],
 .mobile-menu a[hidden],
 .social-icon[hidden] {
     display: none !important;
 }
 
-@media (max-width: 768px) {
-    .nav-wa {
-        display: none;
+@media (max-width: 480px) {
+    .nav-socials {
+        gap: 6px;
+    }
+
+    .nav-icon {
+        width: 34px;
+        height: 34px;
+        font-size: 0.95rem;
     }
 }
