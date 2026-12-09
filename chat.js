@@ -17,7 +17,7 @@
   var REVISIONS = 'Up to 3 revisions are included free with every video. Any revision beyond 3 is added to the invoice.';
 
   var CONFIG = {
-    email: 'ahmedtarekve@gmail.com',
+    email: 'admin@ahmedtarekve.online',
     orderUrl: 'order.html',
     portfolioUrl: 'portfolio.html',
     storageKey: 'atChatHistory'
