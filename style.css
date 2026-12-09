@@ -1816,6 +1816,29 @@ input[type="number"] {
     border-color: #25d366;
 }
 
+/* Telegram keeps its own brand colour so the two icons read apart at 34px */
+.nav-icon.tg {
+    border-color: rgba(34, 158, 217, 0.45);
+    background: rgba(34, 158, 217, 0.1);
+    color: #229ed9;
+}
+
+.nav-icon.tg:hover {
+    background: rgba(34, 158, 217, 0.2);
+    border-color: #229ed9;
+}
+
+.cta-icon.tg {
+    border-color: rgba(34, 158, 217, 0.45);
+    background: rgba(34, 158, 217, 0.1);
+    color: #229ed9;
+}
+
+.cta-icon.tg:hover {
+    background: rgba(34, 158, 217, 0.2);
+    border-color: #229ed9;
+}
+
 .cta-socials {
     display: flex;
     align-items: center;
