@@ -699,43 +699,7 @@
             }
         }
 
-        // VIP International Social Proof Data
-        const salesData = [
-            { name: "Jake from USA", icon: "🇺🇸", desc: "Booked the Premium Package (8 Videos)" },
-            { name: "Liam from UK", icon: "🇬🇧", desc: "Ordered a Custom Editing Package" },
-            { name: "Noah from Canada", icon: "🇨🇦", desc: "Claimed the Growth Package Offer" },
-            { name: "Ethan from Australia", icon: "🇦🇺", desc: "Ordered a High-CTR Thumbnail Pack" }
-        ];
-
-        function showRandomSale() {
-            const popup = document.getElementById('salesPopup');
-            if(popup) {
-                const randomData = salesData[Math.floor(Math.random() * salesData.length)];
-                
-                document.getElementById('salesTitle').innerText = randomData.name;
-                document.getElementById('salesIcon').innerText = randomData.icon;
-                document.getElementById('salesDesc').innerText = randomData.desc;
-
-                popup.classList.add('show');
-
-                setTimeout(() => {
-                    popup.classList.remove('show');
-                }, 5000);
-            }
-        }
-
-        // Trigger first notification after 7 seconds, then repeat every 20 seconds
-        setTimeout(showRandomSale, 7000);
-        setInterval(showRandomSale, 20000);
     </script>
-
-    <div class="sales-popup" id="salesPopup">
-        <div class="sales-popup-icon" id="salesIcon">🇺🇸</div>
-        <div class="sales-popup-content">
-            <p class="sales-popup-title" id="salesTitle">Jake from USA</p>
-            <p class="sales-popup-desc" id="salesDesc">Booked the Premium Package (8 Videos)</p>
-        </div>
-    </div>
 
 </body>
 </html>
