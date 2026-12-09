@@ -20,7 +20,6 @@
             <li><a href="#services">Services</a></li>
             <li><a href="#portfolio">Portfolio</a></li>
             <li><a href="#testimonials">Reviews</a></li>
-            <li><a href="#packages">Packages</a></li>
         </ul>
         <a href="order.html" class="btn-primary nav-btn">Get a Quote</a>
     </nav>
@@ -642,90 +641,6 @@
             </div>
         </div>
 
-        <!-- Packages Section -->
-        <div id="packages" class="portfolio-category pricing-section" style="margin-top: 60px;">
-            <div class="section-header" style="text-align: center; margin-bottom: 40px;">
-                <h3 class="category-title" style="justify-content: center;"><i class="fas fa-tags" style="color: #f59e0b;"></i> Creator Growth Packages</h3>
-                <p style="color: #aaa; margin-top: 10px;">Save time, scale faster, and lock in your monthly content pipeline</p>
-            </div>
-
-            <div class="pricing-grid">
-                <div class="pricing-card glass" style="border: 2px dashed #f59e0b; background: rgba(245, 158, 11, 0.05);">
-                    <h3>Build Your Own <i class="fas fa-sliders-h"></i></h3>
-                    <p class="package-desc">Tailor a custom package around your exact needs</p>
-                    <div class="price" style="font-size: 1.5rem; color: #fff; margin-bottom: 25px;">Custom Quote 🧮</div>
-                    <ul class="features-list">
-                        <li><i class="fas fa-check"></i> Full control over your budget</li>
-                        <li><i class="fas fa-check"></i> Choose your exact deliverables</li>
-                        <li><i class="fas fa-check"></i> Instant price calculation</li>
-                    </ul>
-                    <a href="custom-builder.html" class="order-btn" style="background: #f59e0b; color: #fff;">Customize Now</a>
-                </div>
-
-                <div class="pricing-card glass" style="position: relative;">
-                    <div class="discount-badge">Save $20 🔥</div>
-                    
-                    <h3>Starter Package</h3>
-                    <p class="package-desc">1 Complete Full-Production Video</p>
-                    
-                    <div class="price" style="color: #10b981; display: flex; justify-content: center; align-items: center; gap: 10px;">
-                        <span class="old-price">$85</span> 
-                        <span class="dynamic-price" data-price-usd="65">$65 USD</span>
-                    </div>
-                    
-                    <ul class="features-list">
-                        <li><i class="fas fa-check"></i> 1 Viral Video Ideation & Concept</li>
-                        <li><i class="fas fa-check"></i> Full Retention Script (&gt; 8 mins)</li>
-                        <li><i class="fas fa-check"></i> High-End Cinematic Editing</li>
-                        <li><i class="fas fa-check"></i> 1 High-CTR Thumbnail Design</li>
-                    </ul>
-                    <a href="javascript:void(0)" onclick="buyPackage('Starter Package (1 Video)', this)" class="order-btn">Get Started</a>
-                </div>
-
-                <div class="pricing-card glass premium-card" style="position: relative;">
-                    <div class="popular-badge">Most Popular 🔥</div>
-                    <div class="discount-badge" style="right: auto; left: 15px; transform: rotate(3deg); background: #f59e0b;">Save $100 🎁</div>
-                    
-                    <h3>Premium Package</h3>
-                    <p class="package-desc">8 Videos (4 Long-Form + 4 Shorts)</p>
-                    
-                    <div class="price" style="color: #10b981; display: flex; justify-content: center; align-items: center; gap: 10px;">
-                        <span class="old-price">$450</span> 
-                        <span class="dynamic-price" data-price-usd="350">$350 USD</span>
-                    </div>
-                    
-                    <ul class="features-list">
-                        <li><i class="fas fa-check"></i> 4 Long-Form Videos + 4 Viral Shorts</li>
-                        <li><i class="fas fa-check"></i> Viral Ideation &amp; Full Scripts for All</li>
-                        <li><i class="fas fa-check"></i> Master-Level Editing &amp; Sound Design</li>
-                        <li><i class="fas fa-check"></i> 12 High-CTR Thumbnails (A/B Testing)</li>
-                        <li><i class="fas fa-check"></i> 3 Viral Title Variations per Video</li>
-                    </ul>
-                    <a href="javascript:void(0)" onclick="buyPackage('Premium Package (8 Videos)', this)" class="order-btn premium-btn">Claim Premium Package</a>
-                </div>
-
-                <div class="pricing-card glass" style="position: relative;">
-                    <div class="discount-badge">Save $80 🔥</div>
-                    
-                    <h3>Growth Package</h3>
-                    <p class="package-desc">4 Long-Form Videos</p>
-                    
-                    <div class="price" style="color: #10b981; display: flex; justify-content: center; align-items: center; gap: 10px;">
-                        <span class="old-price">$400</span> 
-                        <span class="dynamic-price" data-price-usd="320">$320 USD</span>
-                    </div>
-                    
-                    <ul class="features-list">
-                        <li><i class="fas fa-check"></i> 4 Long-Form YouTube Videos</li>
-                        <li><i class="fas fa-check"></i> Complete Scripts &amp; Viral Concepts</li>
-                        <li><i class="fas fa-check"></i> High-Retention Editing for All Videos</li>
-                        <li><i class="fas fa-check"></i> 12 High-CTR Thumbnails (A/B Testing)</li>
-                        <li><i class="fas fa-check"></i> 3 Viral Title Variations per Video</li>
-                    </ul>
-                    <a href="javascript:void(0)" onclick="buyPackage('Growth Package (4 Videos)', this)" class="order-btn">Get Growth Package</a>
-                </div>
-            </div>
-        </div>
     </section>
 
     <section class="final-cta section-pad">
@@ -775,17 +690,6 @@
     </footer>
 
     <script>
-        // Package Checkout Handler
-        function buyPackage(pkgName, btnElement) {
-            const card = btnElement.closest('.pricing-card');
-            const priceText = card.querySelector('.dynamic-price').innerText;
-            
-            localStorage.setItem('selectedPackage', pkgName);
-            localStorage.setItem('packagePrice', priceText);
-            
-            window.location.href = 'package.html';
-        }
-
         // Horizontal Slider Scroll Function
         function scrollContainer(containerId, direction) {
             const container = document.getElementById(containerId);
