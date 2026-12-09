@@ -1631,3 +1631,18 @@ input[type="number"] {
         scroll-margin-top: 84px;
     }
 }
+
+/* Inline error message on the order form */
+.form-error {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+    padding: 14px 16px;
+    border-radius: 10px;
+    border: 1px solid rgba(239, 68, 68, 0.45);
+    background: rgba(239, 68, 68, 0.1);
+    color: #fca5a5;
+    font-weight: 600;
+    font-size: 0.95rem;
+}

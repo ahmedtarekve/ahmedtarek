@@ -21,6 +21,10 @@
         <div class="form-wrapper glass glow-border" id="mainFormContainer">
             <h2 class="gradient-text" style="text-align: center;">Start a New Project</h2>
             <p style="text-align: center; margin-bottom: 30px; color: var(--text-muted);">Fill out the brief below and I'll get back to you with a tailored production plan for your channel or brand.</p>
+            <div class="form-error" id="formError" role="alert" style="display: none;">
+                <i class="fas fa-circle-exclamation"></i>
+                <span id="formErrorText">Something went wrong and your inquiry was not sent.</span>
+            </div>
 
             <form id="projectForm">
                 <div class="form-grid">
@@ -128,13 +132,24 @@
             formData.delete('service');
             formData.append('service', selectedServices);
 
-            // Send data to Google Sheets
-            fetch(scriptURL, { 
-                method: 'POST', 
-                body: new URLSearchParams(formData),
-                mode: 'no-cors' 
+            // Send data to Google Sheets. The response is read here on purpose:
+            // the old no-cors request resolved even when the send failed, which
+            // showed a thank-you screen and lost the lead.
+            fetch(scriptURL, {
+                method: 'POST',
+                body: new URLSearchParams(formData)
             })
-            .then(() => {
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error('Server responded with status ' + response.status);
+                }
+                return response.text();
+            })
+            .then(result => {
+                if (!/success/i.test(result)) {
+                    throw new Error('Unexpected server response');
+                }
+
                 // Customize success message based on preferred contact method
                 const contactMethod = formData.get('contact_preference') || "WhatsApp";
                 document.getElementById('dynamicSuccessOrder').innerText = `I've received your project brief! Check your email inbox right now for a confirmation message, and I'll reach out to you via ${contactMethod} shortly to kick things off.`;
@@ -145,7 +160,11 @@
                 window.scrollTo({ top: 0, behavior: 'smooth' });
             })
             .catch(error => {
-                alert('Connection error! Please check your internet connection and try again.');
+                console.error('Inquiry submission failed:', error);
+                const errorBox = document.getElementById('formError');
+                if (errorBox) {
+                    errorBox.style.display = 'flex';
+                }
                 btn.disabled = false;
                 btn.innerHTML = '<i class="fas fa-paper-plane"></i> Submit Project Inquiry';
             });
