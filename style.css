@@ -1843,31 +1843,6 @@ input[type="number"] {
     border-color: #25d366;
 }
 
-/* Telegram slot: styled and in place, waiting for the username to be filled in */
-.nav-icon.tg-pending,
-.cta-icon.tg-pending {
-    border-color: rgba(41, 171, 226, 0.4);
-    background: rgba(41, 171, 226, 0.1);
-    color: #29abe2;
-    cursor: default;
-}
-
-.nav-icon.tg-pending:hover,
-.cta-icon.tg-pending:hover {
-    border-color: rgba(41, 171, 226, 0.4);
-    background: rgba(41, 171, 226, 0.1);
-}
-
-.social-icon.tg-pending {
-    color: #29abe2;
-    cursor: default;
-}
-
-.mobile-menu a.tg-pending {
-    opacity: 0.55;
-    cursor: default;
-}
-
 .nav-icon[hidden],
 .cta-icon[hidden],
 .mobile-menu a[hidden],
