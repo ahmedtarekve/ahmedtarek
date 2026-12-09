@@ -1017,19 +1017,23 @@ ul {
     padding: 80px 20px 40px;
 }
 
+/* Back link: sits in the flow so it can never cover a form field */
 .back-home {
-    position: fixed;
-    top: 25px;
-    left: 25px;
+    position: static;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 22px;
     padding: 10px 20px;
     border-radius: 50px;
     font-weight: 600;
     font-size: 0.9rem;
-    z-index: 100;
+    color: var(--text-main);
+    background: rgba(12, 12, 18, 0.92);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
     transition: 0.3s;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
 }
 
 .back-home:hover {
@@ -1484,8 +1488,7 @@ input[type="number"] {
         padding: 75px 15px 30px;
     }
     .back-home {
-        top: 15px;
-        left: 15px;
+        margin-bottom: 16px;
         padding: 8px 15px;
         font-size: 0.82rem;
     }
@@ -1700,5 +1703,129 @@ input[type="number"] {
 
     .about-inner .section-title {
         font-size: 2rem;
+    }
+}
+
+/* ---- Click-to-load video facades (poster now, player on click) ---- */
+.video-facade {
+    position: relative;
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: #000;
+    cursor: pointer;
+    line-height: 0;
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+.wistia-card .video-facade {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    border-radius: 0;
+}
+
+.video-facade img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s ease, filter 0.35s ease;
+}
+
+.portfolio-grid .video-facade img {
+    height: auto;
+}
+
+.video-facade:hover img {
+    transform: scale(1.03);
+    filter: brightness(1.08);
+}
+
+.video-facade:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 3px;
+}
+
+.video-facade-play {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 18px;
+    background: rgba(0, 0, 0, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.video-facade:hover .video-facade-play,
+.video-facade:focus-visible .video-facade-play {
+    background: var(--primary-color);
+    transform: translate(-50%, -50%) scale(1.06);
+}
+
+.video-embed-player {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 16px;
+}
+
+.portfolio-grid .video-embed-player {
+    height: auto;
+}
+
+/* ---- WhatsApp CTA ---- */
+.nav-wa,
+.wa-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border-radius: 50px;
+    border: 1px solid rgba(37, 211, 102, 0.45);
+    background: rgba(37, 211, 102, 0.1);
+    color: #25d366;
+    font-weight: 600;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.nav-wa:hover,
+.wa-cta:hover {
+    background: rgba(37, 211, 102, 0.2);
+    border-color: #25d366;
+    color: #25d366;
+}
+
+.wa-cta {
+    font-size: 1rem;
+    padding: 12px 22px;
+    margin-top: 4px;
+}
+
+.nav-wa[hidden],
+.wa-cta[hidden],
+.mobile-menu a[hidden],
+.social-icon[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 768px) {
+    .nav-wa {
+        display: none;
     }
 }
