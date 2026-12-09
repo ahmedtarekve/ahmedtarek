@@ -1529,3 +1529,105 @@ input[type="number"] {
     0%, 100% { transform: translateX(0); opacity: 0.65; }
     50% { transform: translateX(6px); opacity: 1; }
 }
+
+/* ---- Mobile navigation, header spacing and anchor offset ---- */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-btn {
+    white-space: nowrap;
+}
+
+.nav-toggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text-main);
+    font-size: 1.05rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.nav-toggle:hover,
+.nav-toggle[aria-expanded="true"] {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+.mobile-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    padding: 8px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    background: rgba(10, 10, 10, 0.97);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.55);
+}
+
+.mobile-menu.open {
+    display: flex;
+}
+
+.mobile-menu a {
+    padding: 13px 16px;
+    border-radius: 8px;
+    color: var(--text-muted);
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.mobile-menu a:hover,
+.mobile-menu a:focus {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+/* Section headings must clear the fixed navbar when a nav link is clicked */
+#home,
+#trusted,
+#services,
+#portfolio,
+#testimonials {
+    scroll-margin-top: 110px;
+}
+
+/* The nav links collide with the logo and the quote button before 768px,
+   so they collapse into the menu button one breakpoint earlier */
+@media (max-width: 900px) {
+    .nav-links {
+        display: none;
+    }
+
+    .nav-toggle {
+        display: inline-flex;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-toggle {
+        width: 36px;
+        height: 36px;
+        font-size: 1rem;
+    }
+
+    #home,
+    #trusted,
+    #services,
+    #portfolio,
+    #testimonials {
+        scroll-margin-top: 84px;
+    }
+}
