@@ -134,8 +134,8 @@
       id: 'experience',
       terms: [['experience', 3], ['client', 3], ['worked with', 4], ['brand', 3], ['testimonial', 3], ['review', 4], ['trusted', 3], ['results', 2], ['track record', 3]],
       ar: [['خبره', 3], ['عملاء', 3], ['اشتغلت مع', 4], ['براند', 3], ['تقييم', 4], ['نتايج', 2], ['سمعه', 2]],
-      reply: '150+ projects delivered, 50M+ organic views, 99.7% client satisfaction. Channels like Minimind, Tradeify TV and Platinum Pace are on the client wall, and the reviews on the homepage are real client quotes.',
-      replyAr: 'أكتر من 150 مشروع متسلّم، وأكتر من 50 مليون مشاهدة عضوية، و99.7% رضا عملاء. قنوات زي Minimind وTradeify TV وPlatinum Pace على حيطة العملاء، والتقييمات على الصفحة الرئيسية كلام عملاء حقيقي.'
+      reply: '150+ projects delivered, 50M+ organic views, 99% client satisfaction. Channels like Minimind, Tradeify TV and Platinum Pace are on the client wall, and the reviews on the homepage are real client quotes.',
+      replyAr: 'أكتر من 150 مشروع متسلّم، وأكتر من 50 مليون مشاهدة عضوية، و99% رضا عملاء. قنوات زي Minimind وTradeify TV وPlatinum Pace على حيطة العملاء، والتقييمات على الصفحة الرئيسية كلام عملاء حقيقي.'
     },
     {
       id: 'contact',
