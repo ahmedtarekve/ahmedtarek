@@ -41,8 +41,8 @@ const allProjects = [
         categories: ['all', 'youtube'],
         type: 'horizontal',
         content: `
-            <button class="video-facade" type="button" data-wistia-id="fqxv163bbz" aria-label="Play portfolio video">
-                <img src="posters/fqxv163bbz.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+            <button class="video-facade" type="button" data-wistia-id="hj3b7jyhnn" aria-label="Play portfolio video">
+                <img src="posters/hj3b7jyhnn.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
                 <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
             </button>
         `
@@ -53,8 +53,8 @@ const allProjects = [
         categories: ['all', 'youtube'],
         type: 'horizontal',
         content: `
-            <button class="video-facade" type="button" data-wistia-id="hj3b7jyhnn" aria-label="Play portfolio video">
-                <img src="posters/hj3b7jyhnn.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+            <button class="video-facade" type="button" data-wistia-id="k7hxbxu0xg" aria-label="Play portfolio video">
+                <img src="posters/k7hxbxu0xg.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
                 <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
             </button>
         `
@@ -65,8 +65,8 @@ const allProjects = [
         categories: ['all', 'youtube'],
         type: 'horizontal',
         content: `
-            <button class="video-facade" type="button" data-wistia-id="406or55x14" aria-label="Play portfolio video">
-                <img src="posters/406or55x14.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+            <button class="video-facade" type="button" data-wistia-id="liotij8p16" aria-label="Play portfolio video">
+                <img src="posters/liotij8p16.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
                 <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
             </button>
         `
@@ -77,8 +77,8 @@ const allProjects = [
         categories: ['all', 'youtube'],
         type: 'horizontal',
         content: `
-            <button class="video-facade" type="button" data-wistia-id="uni6my2jzd" aria-label="Play portfolio video">
-                <img src="posters/uni6my2jzd.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+            <button class="video-facade" type="button" data-wistia-id="2iwbvfxy6f" aria-label="Play portfolio video">
+                <img src="posters/2iwbvfxy6f.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
                 <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
             </button>
         `
@@ -89,8 +89,8 @@ const allProjects = [
         categories: ['all', 'youtube'],
         type: 'horizontal',
         content: `
-            <button class="video-facade" type="button" data-wistia-id="21k7u1z5i9" aria-label="Play portfolio video">
-                <img src="posters/21k7u1z5i9.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+            <button class="video-facade" type="button" data-wistia-id="fqxv163bbz" aria-label="Play portfolio video">
+                <img src="posters/fqxv163bbz.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
                 <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
             </button>
         `
@@ -101,8 +101,8 @@ const allProjects = [
         categories: ['all', 'youtube'],
         type: 'horizontal',
         content: `
-            <button class="video-facade" type="button" data-wistia-id="frzqz0a5fa" aria-label="Play portfolio video">
-                <img src="posters/frzqz0a5fa.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+            <button class="video-facade" type="button" data-wistia-id="gmv249blvf" aria-label="Play portfolio video">
+                <img src="posters/gmv249blvf.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
                 <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
             </button>
         `
@@ -113,14 +113,26 @@ const allProjects = [
         categories: ['all', 'youtube'],
         type: 'horizontal',
         content: `
-            <button class="video-facade" type="button" data-wistia-id="y43pz9lezv" aria-label="Play portfolio video">
-                <img src="posters/y43pz9lezv.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+            <button class="video-facade" type="button" data-wistia-id="qhwc9gl51m" aria-label="Play portfolio video">
+                <img src="posters/qhwc9gl51m.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
                 <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
             </button>
         `
     },
 
     // Video 8
+    {
+        categories: ['all', 'youtube'],
+        type: 'horizontal',
+        content: `
+            <button class="video-facade" type="button" data-wistia-id="hd9m9z4vym" aria-label="Play portfolio video">
+                <img src="posters/hd9m9z4vym.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+                <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
+            </button>
+        `
+    },
+
+    // Video 9
     {
         categories: ['all', 'youtube'],
         type: 'horizontal',
@@ -132,19 +144,31 @@ const allProjects = [
         `
     },
 
-    // Video 9
+    // Video 10
     {
         categories: ['all', 'youtube'],
         type: 'horizontal',
         content: `
-            <button class="video-facade" type="button" data-wistia-id="k7hxbxu0xg" aria-label="Play portfolio video">
-                <img src="posters/k7hxbxu0xg.jpg" alt="" width="800" height="380" loading="lazy" decoding="async">
+            <button class="video-facade" type="button" data-wistia-id="vi31qw5ax5" aria-label="Play portfolio video">
+                <img src="posters/vi31qw5ax5.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
                 <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
             </button>
         `
     },
 
-    // Video 10
+    // Video 11
+    {
+        categories: ['all', 'youtube'],
+        type: 'horizontal',
+        content: `
+            <button class="video-facade" type="button" data-wistia-id="406or55x14" aria-label="Play portfolio video">
+                <img src="posters/406or55x14.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+                <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
+            </button>
+        `
+    },
+
+    // Video 12
     {
         categories: ['all', 'youtube'],
         type: 'horizontal',
@@ -156,7 +180,31 @@ const allProjects = [
         `
     },
 
-    // Video 11
+    // Video 13
+    {
+        categories: ['all', 'youtube'],
+        type: 'horizontal',
+        content: `
+            <button class="video-facade" type="button" data-wistia-id="cstgmadioi" aria-label="Play portfolio video">
+                <img src="posters/cstgmadioi.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+                <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
+            </button>
+        `
+    },
+
+    // Video 14
+    {
+        categories: ['all', 'youtube'],
+        type: 'horizontal',
+        content: `
+            <button class="video-facade" type="button" data-wistia-id="dbbn6z6jjk" aria-label="Play portfolio video">
+                <img src="posters/dbbn6z6jjk.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+                <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
+            </button>
+        `
+    },
+
+    // Video 15
     {
         categories: ['all', 'youtube'],
         type: 'horizontal',
@@ -168,7 +216,67 @@ const allProjects = [
         `
     },
 
-    // Video 12
+    // Video 16
+    {
+        categories: ['all', 'youtube'],
+        type: 'horizontal',
+        content: `
+            <button class="video-facade" type="button" data-wistia-id="uni6my2jzd" aria-label="Play portfolio video">
+                <img src="posters/uni6my2jzd.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+                <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
+            </button>
+        `
+    },
+
+    // Video 17
+    {
+        categories: ['all', 'youtube'],
+        type: 'horizontal',
+        content: `
+            <button class="video-facade" type="button" data-wistia-id="21k7u1z5i9" aria-label="Play portfolio video">
+                <img src="posters/21k7u1z5i9.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+                <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
+            </button>
+        `
+    },
+
+    // Video 18
+    {
+        categories: ['all', 'youtube'],
+        type: 'horizontal',
+        content: `
+            <button class="video-facade" type="button" data-wistia-id="y43pz9lezv" aria-label="Play portfolio video">
+                <img src="posters/y43pz9lezv.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+                <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
+            </button>
+        `
+    },
+
+    // Video 19
+    {
+        categories: ['all', 'youtube'],
+        type: 'horizontal',
+        content: `
+            <button class="video-facade" type="button" data-wistia-id="frzqz0a5fa" aria-label="Play portfolio video">
+                <img src="posters/frzqz0a5fa.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+                <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
+            </button>
+        `
+    },
+
+    // Video 20
+    {
+        categories: ['all', 'youtube'],
+        type: 'horizontal',
+        content: `
+            <button class="video-facade" type="button" data-wistia-id="8ufr08olrf" aria-label="Play portfolio video">
+                <img src="posters/8ufr08olrf.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+                <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
+            </button>
+        `
+    },
+
+    // Video 21
     {
         categories: ['all', 'youtube'],
         type: 'horizontal',
@@ -179,110 +287,4 @@ const allProjects = [
             </button>
         `
     },
-
-    // Video 13
-    {
-        categories: ['all', 'youtube'],
-        type: 'horizontal',
-        content: `
-            <button class="video-facade" type="button" data-wistia-id="gmv249blvf" aria-label="Play portfolio video">
-                <img src="posters/gmv249blvf.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
-                <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
-            </button>
-        `
-    },
-  // Video 14
-{
-    categories: ['all', 'youtube'],
-    type: 'horizontal',
-    content: `
-            <button class="video-facade" type="button" data-wistia-id="liotij8p16" aria-label="Play portfolio video">
-                <img src="posters/liotij8p16.jpg" alt="" width="800" height="342" loading="lazy" decoding="async">
-                <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
-            </button>
-        `
-},
-
-// Video 15
-{
-    categories: ['all', 'youtube'],
-    type: 'horizontal',
-    content: `
-            <button class="video-facade" type="button" data-wistia-id="qhwc9gl51m" aria-label="Play portfolio video">
-                <img src="posters/qhwc9gl51m.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
-                <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
-            </button>
-        `
-},
-    // Video 16
-{
-    categories: ['all', 'youtube'],
-    type: 'horizontal',
-    content: `
-            <button class="video-facade" type="button" data-wistia-id="hd9m9z4vym" aria-label="Play portfolio video">
-                <img src="posters/hd9m9z4vym.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
-                <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
-            </button>
-        `
-},
-
-// Video 17
-{
-    categories: ['all', 'youtube'],
-    type: 'horizontal',
-    content: `
-            <button class="video-facade" type="button" data-wistia-id="cstgmadioi" aria-label="Play portfolio video">
-                <img src="posters/cstgmadioi.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
-                <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
-            </button>
-        `
-},
-
-// Video 18
-{
-    categories: ['all', 'youtube'],
-    type: 'horizontal',
-    content: `
-            <button class="video-facade" type="button" data-wistia-id="dbbn6z6jjk" aria-label="Play portfolio video">
-                <img src="posters/dbbn6z6jjk.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
-                <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
-            </button>
-        `
-},
-
-// Video 19
-{
-    categories: ['all', 'youtube'],
-    type: 'horizontal',
-    content: `
-            <button class="video-facade" type="button" data-wistia-id="vi31qw5ax5" aria-label="Play portfolio video">
-                <img src="posters/vi31qw5ax5.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
-                <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
-            </button>
-        `
-},
-
-    // Video 20
-{
-    categories: ['all', 'youtube'],
-    type: 'horizontal',
-    content: `
-            <button class="video-facade" type="button" data-wistia-id="8ufr08olrf" aria-label="Play portfolio video">
-                <img src="posters/8ufr08olrf.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
-                <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
-            </button>
-        `
-},
-
-// Video 21
-{
-    categories: ['all', 'youtube'],
-    type: 'horizontal',
-    content: `
-            <button class="video-facade" type="button" data-wistia-id="2iwbvfxy6f" aria-label="Play portfolio video">
-                <img src="posters/2iwbvfxy6f.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
-                <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
-            </button>
-        `
-},
 ];
