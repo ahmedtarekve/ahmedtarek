@@ -21,7 +21,7 @@
     <meta name="twitter:image" content="https://ahmedtarekve.online/og-image.png">
     <meta name="twitter:image:alt" content="Ahmed Tarek, retention-driven video editor and content creator">
     <link rel="icon" type="image/png" href="favicon.png">
-    <link rel="stylesheet" href="style.css?v=9">
+    <link rel="stylesheet" href="style.css?v=10">
     <link rel="stylesheet" href="chat.css?v=2">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -45,23 +45,24 @@
             <form id="projectForm">
                 <div class="form-grid">
                     <div class="input-group">
-                        <label>Your Name / Channel Name</label>
-                        <input type="text" name="name" placeholder="e.g. Alex / Channel Name" required>
+                        <label for="name">Your Name / Channel Name</label>
+                        <input type="text" id="name" name="name" placeholder="e.g. Alex / Channel Name" autocomplete="name" required>
                     </div>
 
                     <div class="input-group">
-                        <label>Email Address</label>
-                        <input type="email" name="email" placeholder="you@example.com" required>
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" inputmode="email" required>
                     </div>
 
                     <div class="input-group">
-                        <label>WhatsApp / Phone Number (With Country Code)</label>
-                        <input type="tel" name="whatsapp" placeholder="+1 (555) 000-0000" dir="ltr" style="text-align: left;" required>
+                        <label for="whatsapp">WhatsApp / Phone Number (With Country Code)</label>
+                        <input type="tel" id="whatsapp" name="whatsapp" placeholder="+20 101 234 5678" autocomplete="tel" inputmode="tel" dir="ltr" style="text-align: left;" pattern="\+?[0-9][0-9 ()./-]{6,19}" title="Digits only, starting with your country code. Example: +20 101 234 5678" aria-describedby="whatsappHint" required>
+                        <p class="field-hint" id="whatsappHint">Include the country code, e.g. +20 101 234 5678.</p>
                     </div>
-                    
+
                     <div class="input-group">
-                        <label>Preferred Contact Method</label>
-                        <select name="contact_preference" required>
+                        <label for="contactPreference">Preferred Contact Method</label>
+                        <select id="contactPreference" name="contact_preference" required>
                             <option value="" disabled selected>Select Preferred Method</option>
                             <option value="WhatsApp">WhatsApp</option>
                             <option value="Email">Email</option>
@@ -71,41 +72,49 @@
                     </div>
 
                     <div class="input-group full-width">
-                        <label>Estimated Budget ($ USD)</label>
-                        <input type="number" name="budget" placeholder="e.g. 500 (in USD)">
+                        <label for="budget">Estimated Budget ($ USD)</label>
+                        <input type="number" id="budget" name="budget" placeholder="e.g. 500" inputmode="numeric" min="50" max="100000" step="10" aria-describedby="budgetHint">
+                        <p class="field-hint" id="budgetHint">Optional. A rough range is fine, anywhere from 50 to 100,000 USD.</p>
                     </div>
                 </div>
 
-                <div class="input-group full-width" style="margin-bottom: 20px; margin-top: 10px;">
-                    <label>Services Needed (Select all that apply)</label>
-                    <div class="checkbox-group">
+                <fieldset class="services-fieldset full-width" aria-describedby="servicesError">
+                    <legend>Services Needed (Select at least one)</legend>
+                    <div class="checkbox-group" id="servicesGroup">
                         <label class="checkbox-label">
-                            <input type="checkbox" name="service" value="Retention Video Editing">
+                            <input type="checkbox" id="service1" name="service" value="Retention Video Editing">
                             <span>Retention Video Editing</span>
                         </label>
                         <label class="checkbox-label">
-                            <input type="checkbox" name="service" value="Viral Scriptwriting">
+                            <input type="checkbox" id="service2" name="service" value="Viral Scriptwriting">
                             <span>Viral Scriptwriting</span>
                         </label>
                         <label class="checkbox-label">
-                            <input type="checkbox" name="service" value="High-CTR Thumbnail Design">
+                            <input type="checkbox" id="service3" name="service" value="High-CTR Thumbnail Design">
                             <span>High-CTR Thumbnail Design</span>
                         </label>
                         <label class="checkbox-label">
-                            <input type="checkbox" name="service" value="Full Production Package (Video + Script + Thumbnail)">
+                            <input type="checkbox" id="service4" name="service" value="Full Production Package (Video + Script + Thumbnail)">
                             <span>Full-Stack Package (Video + Script + Thumbnail)</span>
                         </label>
                     </div>
-                </div>
+                    <p class="services-error" id="servicesError" role="alert">Pick at least one service.</p>
+                </fieldset>
 
                 <div class="input-group full-width">
-                    <label>Project Details & Vision</label>
-                    <textarea name="description" rows="4" placeholder="What is the goal of your videos? Share your channel link, target pacing/style, or any reference videos..." required></textarea>
+                    <label for="description">Project Details &amp; Vision</label>
+                    <textarea id="description" name="description" rows="4" placeholder="What is the goal of your videos? Share your channel link, target pacing/style, or any reference videos..." required></textarea>
+                </div>
+
+                <div class="hp-field" aria-hidden="true">
+                    <label for="companyWebsite">Company website</label>
+                    <input type="text" id="companyWebsite" name="company_website" tabindex="-1" autocomplete="off">
                 </div>
 
                 <button type="submit" class="btn-primary submit-btn" id="submitBtn" style="margin-top: 20px;">
                     <i class="fas fa-paper-plane"></i> Submit Project Inquiry
                 </button>
+                <p class="privacy-note">I only use these details to reply about your project. <a href="privacy.html">What happens to them</a>.</p>
             </form>
         </div>
 
@@ -114,7 +123,7 @@
             <h2 style="color: white; margin-bottom: 15px; font-size: 2.2rem;">Project Inquiry Received! 🎉</h2>
             
             <p id="dynamicSuccessOrder" style="color: var(--text-muted); font-size: 1.1rem; max-width: 520px; margin: 0 auto; line-height: 1.7;">
-                I've received your project details. Please check your inbox for a confirmation email.
+                Your brief is with me. I'll come back to you on the contact method you chose to talk the project through.
             </p>
             
             <a href="index.html" class="btn-primary" style="margin-top: 35px; display: inline-flex; justify-content: center;">
@@ -127,26 +136,56 @@
     <script>
         // Google Apps Script Webhook URL
         const scriptURL = 'https://script.google.com/macros/s/AKfycbzbl2Vrflp3QeVAG4pbMOSxWF4ixYZThY36BDNd1R_zCXD-HCL0HxhR2czCdVfDvq_2/exec';
-        
+
         const form = document.getElementById('projectForm');
         const btn = document.getElementById('submitBtn');
         const mainFormContainer = document.getElementById('mainFormContainer');
         const successContainer = document.getElementById('successContainer');
+        const servicesGroup = document.getElementById('servicesGroup');
+        const servicesError = document.getElementById('servicesError');
+
+        function clearServicesError() {
+            servicesError.classList.remove('visible');
+            servicesGroup.classList.remove('invalid');
+        }
+
+        servicesGroup.addEventListener('change', clearServicesError);
 
         form.addEventListener('submit', e => {
             e.preventDefault();
-            
+
+            // At least one service is required. The checkboxes are a group, so
+            // the browser's own "required" does not cover them.
+            const pickedServices = new FormData(form).getAll('service');
+            if (pickedServices.length === 0) {
+                servicesError.classList.add('visible');
+                servicesGroup.classList.add('invalid');
+                const first = servicesGroup.querySelector('input');
+                if (first) first.focus();
+                return;
+            }
+            clearServicesError();
+
             // Update button state during submission
             btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending Inquiry...';
             btn.disabled = true;
 
             const formData = new FormData(form);
-            
+
+            // Honeypot: a real visitor never sees this field. Drop the
+            // submission quietly and tell the server nothing.
+            const trap = (formData.get('company_website') || '').trim();
+            formData.delete('company_website');
+            if (trap) {
+                btn.disabled = false;
+                btn.innerHTML = '<i class="fas fa-paper-plane"></i> Submit Project Inquiry';
+                return;
+            }
+
             // Combine selected services into a single string
             const services = formData.getAll('service');
-            const selectedServices = services.length > 0 ? services.join(' + ') : 'Not Specified';
             formData.delete('service');
-            formData.append('service', selectedServices);
+            formData.append('service', services.join(' + '));
 
             // Send data to Google Sheets. The response is read here on purpose:
             // the old no-cors request resolved even when the send failed, which
@@ -166,9 +205,10 @@
                     throw new Error('Unexpected server response');
                 }
 
-                // Customize success message based on preferred contact method
-                const contactMethod = formData.get('contact_preference') || "WhatsApp";
-                document.getElementById('dynamicSuccessOrder').innerText = `I've received your project brief! Check your email inbox right now for a confirmation message, and I'll reach out to you via ${contactMethod} shortly to kick things off.`;
+                // Success screen. It only claims what actually happened: the
+                // brief reached the sheet. No promise about a confirmation email.
+                const contactMethod = formData.get('contact_preference') || 'WhatsApp';
+                document.getElementById('dynamicSuccessOrder').innerText = `Your brief is with me. I'll come back to you on ${contactMethod} to talk the project through. If anything changes on your side, reply to that message and it lands in the same place.`;
 
                 // Hide form and display success screen
                 mainFormContainer.style.display = 'none';

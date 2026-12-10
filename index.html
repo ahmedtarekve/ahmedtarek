@@ -21,10 +21,84 @@
     <meta name="twitter:image" content="https://ahmedtarekve.online/og-image.png">
     <meta name="twitter:image:alt" content="Ahmed Tarek, retention-driven video editor and content creator">
     <link rel="icon" type="image/png" href="favicon.png">
-    <link rel="stylesheet" href="style.css?v=9">
+    <link rel="stylesheet" href="style.css?v=10">
     <link rel="stylesheet" href="chat.css?v=2">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://ahmedtarekve.online/#person",
+      "name": "Ahmed Tarek",
+      "jobTitle": "Video Editor & Content Creator",
+      "url": "https://ahmedtarekve.online/",
+      "image": "https://ahmedtarekve.online/og-image.png",
+      "email": "mailto:admin@ahmedtarekve.online",
+      "description": "Retention-driven video editor working with creators and brands on long-form videos, shorts, scripts and thumbnails.",
+      "knowsAbout": [
+        "Video editing",
+        "Retention editing",
+        "YouTube scripting",
+        "Thumbnail design"
+      ],
+      "sameAs": [
+        "https://youtube.com/@ahmedtarekx",
+        "https://t.me/ahmedtarek100",
+        "https://wa.me/1ahmedtarek1"
+      ]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://ahmedtarekve.online/#business",
+      "name": "Ahmed Tarek — Video Editing & Content Production",
+      "url": "https://ahmedtarekve.online/",
+      "image": "https://ahmedtarekve.online/og-image.png",
+      "email": "mailto:admin@ahmedtarekve.online",
+      "founder": {
+        "@id": "https://ahmedtarekve.online/#person"
+      },
+      "areaServed": "Worldwide",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Video services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Retention Video Editing"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Viral Scriptwriting"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "High-CTR Thumbnail Design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Full Production Package: Video, Script and Thumbnail"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
+    </script>
 </head>
 <body>
 
@@ -37,6 +111,7 @@
             <li><a href="#about">About</a></li>
             <li><a href="#portfolio">Portfolio</a></li>
             <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="faq.html">FAQ</a></li>
         </ul>
         <div class="nav-actions">
             <div class="nav-socials">
@@ -59,6 +134,7 @@
             <a href="#about">About</a>
             <a href="#portfolio">Portfolio</a>
             <a href="#testimonials">Reviews</a>
+            <a href="faq.html">FAQ</a>
             <a href="order.html">Get a Quote</a>
             <a href="https://wa.me/1ahmedtarek1?s=p" target="_blank" rel="noopener">WhatsApp</a>
             <a href="https://t.me/ahmedtarek100" target="_blank" rel="noopener">Telegram</a>
@@ -193,7 +269,7 @@
             <!-- Wistia Slider Wrapper -->
             <div class="slider-wrapper">
                 <!-- Left Arrow -->
-                <button class="slider-btn left-btn" onclick="scrollContainer('wistiaRow', -1)"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-btn left-btn" type="button" aria-label="Scroll video portfolio left" onclick="scrollContainer('wistiaRow', -1)"><i class="fas fa-chevron-left"></i></button>
 
                 <!-- The Horizontal Slider Row -->
                 <div class="slider-row" id="wistiaRow">
@@ -370,7 +446,7 @@
                 </div>
                 
                 <!-- Right Arrow -->
-                <button class="slider-btn right-btn" onclick="scrollContainer('wistiaRow', 1)"><i class="fas fa-chevron-right"></i></button>
+                <button class="slider-btn right-btn" type="button" aria-label="Scroll video portfolio right" onclick="scrollContainer('wistiaRow', 1)"><i class="fas fa-chevron-right"></i></button>
             </div>
 
             <!-- View All Button -->
@@ -386,7 +462,7 @@
             <h3 class="category-title"><i class="fas fa-image"></i> High-CTR Thumbnails</h3>
             
             <div class="slider-wrapper">
-                <button class="slider-btn left-btn" onclick="scrollContainer('thumbRow', -1)"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-btn left-btn" type="button" aria-label="Scroll thumbnails left" onclick="scrollContainer('thumbRow', -1)"><i class="fas fa-chevron-left"></i></button>
 
                 <div class="slider-row" id="thumbRow">
                     <div class="thumb-card glass-hover">
@@ -442,7 +518,7 @@
                     </div>
                 </div>
 
-                <button class="slider-btn right-btn" onclick="scrollContainer('thumbRow', 1)"><i class="fas fa-chevron-right"></i></button>
+                <button class="slider-btn right-btn" type="button" aria-label="Scroll thumbnails right" onclick="scrollContainer('thumbRow', 1)"><i class="fas fa-chevron-right"></i></button>
             </div>
         </div>
 
@@ -468,7 +544,7 @@
             </div>
 
             <div class="slider-wrapper">
-                <button class="slider-btn left-btn" onclick="scrollContainer('reviewsRow', -1)"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-btn left-btn" type="button" aria-label="Scroll reviews left" onclick="scrollContainer('reviewsRow', -1)"><i class="fas fa-chevron-left"></i></button>
 
                 <div class="slider-row" id="reviewsRow" style="padding-bottom: 15px;">
                     
@@ -569,7 +645,7 @@
                     
                 </div>
 
-                <button class="slider-btn right-btn" onclick="scrollContainer('reviewsRow', 1)"><i class="fas fa-chevron-right"></i></button>
+                <button class="slider-btn right-btn" type="button" aria-label="Scroll reviews right" onclick="scrollContainer('reviewsRow', 1)"><i class="fas fa-chevron-right"></i></button>
             </div>
         </div>
 
@@ -633,6 +709,7 @@
             <!-- Copyright -->
             <div class="footer-bottom">
                 <p>© 2026 Ahmed Tarek. All Rights Reserved.</p>
+                <p class="footer-links"><a href="faq.html">FAQ</a><a href="privacy.html">Privacy</a><a href="portfolio.html">Portfolio</a></p>
             </div>
         </div>
     </footer>
