@@ -21,11 +21,11 @@
     <meta name="twitter:image" content="https://ahmedtarekve.online/og-image.png">
     <meta name="twitter:image:alt" content="Ahmed Tarek, retention-driven video editor and content creator">
     <link rel="icon" type="image/png" href="favicon.png">
-    <link rel="stylesheet" href="style.css?v=7">
+    <link rel="stylesheet" href="style.css?v=8">
     <link rel="stylesheet" href="chat.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <script src="projects.js?v=3"></script>
+    <script src="projects.js?v=4"></script>
 </head>
 <body style="padding: 50px 20px 80px;">
 
@@ -35,13 +35,15 @@
                 <h2 style="color: #f59e0b; font-size: 2rem; font-weight: 800; margin: 0; display: flex; align-items: center; gap: 12px;">
                     <i class="fas fa-folder-open"></i> Full Video Portfolio
                 </h2>
-                <p id="category-title" style="color: #9ca3af; margin: 6px 0 0; font-size: 0.95rem; font-weight: 500;">Category: All Projects</p>
+                <p id="category-title" aria-live="polite" style="color: #9ca3af; margin: 6px 0 0; font-size: 0.95rem; font-weight: 500;">Showing: All Projects</p>
             </div>
             
             <a href="index.html#portfolio" class="btn-secondary" style="border-color: #f59e0b; color: #f59e0b;">
                 <i class="fas fa-arrow-left"></i> Back to Home
             </a>
         </div>
+
+        <div class="portfolio-filters" id="portfolio-filters" role="group" aria-label="Filter portfolio by category"></div>
 
         <div class="portfolio-grid" id="full-grid">
         </div>
@@ -56,27 +58,73 @@
     </div>
 
     <script>
-        window.onload = function() {
-            const category = localStorage.getItem('portfolioCategory') || 'all';
-            
-            const catNames = {
-                'all': 'All Projects',
-                'youtube': 'Long-Form YouTube Videos',
-                'shorts': 'Viral Shorts & Reels',
-                'education': 'Educational Content',
-                'ads': 'Commercials & Promos',
-                'podcast': 'Podcasts',
-                'graduation': 'Special Projects'
-            };
+        (function () {
+            var CATEGORIES = [
+                { key: 'all', label: 'All Projects' },
+                { key: 'brand-film', label: 'Brand & Film' },
+                { key: 'documentaries', label: 'Documentaries & Explainers' },
+                { key: 'essays', label: 'Essays' },
+                { key: 'shorts', label: 'Shorts & Social' },
+                { key: 'talking-head-motion', label: 'Talking Head & Motion' }
+            ];
 
-            const categoryLabel = catNames[category] || 'All Projects';
-            document.getElementById('category-title').innerText = "Showing: " + categoryLabel;
+            var filterBar = document.getElementById('portfolio-filters');
+            var grid = document.getElementById('full-grid');
+            var title = document.getElementById('category-title');
 
-            const grid = document.getElementById('full-grid');
-            const filtered = allProjects.filter(p => category === 'all' || (p.categories && p.categories.includes(category)));
-            
-            grid.innerHTML = filtered.map(project => `<div class="portfolio-item ${project.type}">${project.content}</div>`).join('');
-        };
+            var stored = null;
+            try { stored = localStorage.getItem('portfolioCategory'); } catch (e) {}
+            var current = CATEGORIES.some(function (c) { return c.key === stored; }) ? stored : 'all';
+
+            var buttons = CATEGORIES.map(function (cat) {
+                var btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'filter-pill';
+                btn.setAttribute('data-filter', cat.key);
+                btn.textContent = cat.label;
+                btn.addEventListener('click', function () { select(cat.key); });
+                filterBar.appendChild(btn);
+                return btn;
+            });
+
+            function select(key) {
+                current = key;
+                var items = allProjects.filter(function (p) {
+                    return key === 'all' || (p.categories && p.categories.indexOf(key) !== -1);
+                });
+
+                grid.innerHTML = items.map(function (p) {
+                    return '<div class="portfolio-item ' + p.type + '">' + p.content + '</div>';
+                }).join('');
+
+                var label = 'All Projects';
+                buttons.forEach(function (btn, i) {
+                    var on = CATEGORIES[i].key === key;
+                    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+                    if (on) label = CATEGORIES[i].label;
+                });
+
+                title.textContent = 'Showing: ' + label + ' (' + items.length + (items.length === 1 ? ' video)' : ' videos)');
+
+                try { localStorage.setItem('portfolioCategory', key); } catch (e) {}
+            }
+
+            // Arrow keys move along the pill row; Enter or Space picks the focused one.
+            filterBar.addEventListener('keydown', function (event) {
+                var i = buttons.indexOf(document.activeElement);
+                if (i === -1) return;
+                var next = null;
+                if (event.key === 'ArrowRight') next = (i + 1) % buttons.length;
+                else if (event.key === 'ArrowLeft') next = (i - 1 + buttons.length) % buttons.length;
+                else if (event.key === 'Home') next = 0;
+                else if (event.key === 'End') next = buttons.length - 1;
+                if (next === null) return;
+                event.preventDefault();
+                buttons[next].focus();
+            });
+
+            select(current);
+        })();
     </script>
     <script src="video-facade.js?v=2"></script>
     <script src="chat.js"></script>

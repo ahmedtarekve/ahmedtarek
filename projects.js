@@ -38,7 +38,7 @@
 const allProjects = [
     // Video 1
     {
-        categories: ['all', 'youtube'],
+        categories: ['all', 'brand-film'],
         type: 'horizontal',
         content: `
             <button class="video-facade" type="button" data-wistia-id="hj3b7jyhnn" aria-label="Play portfolio video">
@@ -50,7 +50,7 @@ const allProjects = [
 
     // Video 2
     {
-        categories: ['all', 'youtube'],
+        categories: ['all', 'documentaries'],
         type: 'horizontal',
         content: `
             <button class="video-facade" type="button" data-wistia-id="k7hxbxu0xg" aria-label="Play portfolio video">
@@ -62,7 +62,7 @@ const allProjects = [
 
     // Video 3
     {
-        categories: ['all', 'youtube'],
+        categories: ['all', 'brand-film'],
         type: 'horizontal',
         content: `
             <button class="video-facade" type="button" data-wistia-id="liotij8p16" aria-label="Play portfolio video">
@@ -74,7 +74,7 @@ const allProjects = [
 
     // Video 4
     {
-        categories: ['all', 'youtube'],
+        categories: ['all', 'documentaries'],
         type: 'horizontal',
         content: `
             <button class="video-facade" type="button" data-wistia-id="2iwbvfxy6f" aria-label="Play portfolio video">
@@ -86,7 +86,7 @@ const allProjects = [
 
     // Video 5
     {
-        categories: ['all', 'youtube'],
+        categories: ['all', 'essays'],
         type: 'horizontal',
         content: `
             <button class="video-facade" type="button" data-wistia-id="gmv249blvf" aria-label="Play portfolio video">
@@ -98,7 +98,7 @@ const allProjects = [
 
     // Video 6
     {
-        categories: ['all', 'youtube'],
+        categories: ['all', 'shorts'],
         type: 'horizontal',
         content: `
             <button class="video-facade" type="button" data-wistia-id="fqxv163bbz" aria-label="Play portfolio video">
@@ -110,7 +110,7 @@ const allProjects = [
 
     // Video 7
     {
-        categories: ['all', 'youtube'],
+        categories: ['all', 'brand-film'],
         type: 'horizontal',
         content: `
             <button class="video-facade" type="button" data-wistia-id="qhwc9gl51m" aria-label="Play portfolio video">
@@ -122,7 +122,7 @@ const allProjects = [
 
     // Video 8
     {
-        categories: ['all', 'youtube'],
+        categories: ['all', 'talking-head-motion'],
         type: 'horizontal',
         content: `
             <button class="video-facade" type="button" data-wistia-id="hd9m9z4vym" aria-label="Play portfolio video">
@@ -134,7 +134,7 @@ const allProjects = [
 
     // Video 9
     {
-        categories: ['all', 'youtube'],
+        categories: ['all', 'essays'],
         type: 'horizontal',
         content: `
             <button class="video-facade" type="button" data-wistia-id="21k7u1z5i9" aria-label="Play portfolio video">
@@ -146,7 +146,7 @@ const allProjects = [
 
     // Video 10
     {
-        categories: ['all', 'youtube'],
+        categories: ['all', 'shorts'],
         type: 'horizontal',
         content: `
             <button class="video-facade" type="button" data-wistia-id="vi31qw5ax5" aria-label="Play portfolio video">
@@ -158,7 +158,7 @@ const allProjects = [
 
     // Video 11
     {
-        categories: ['all', 'youtube'],
+        categories: ['all', 'essays'],
         type: 'horizontal',
         content: `
             <button class="video-facade" type="button" data-wistia-id="bbftrbwlvt" aria-label="Play portfolio video">
@@ -170,7 +170,7 @@ const allProjects = [
 
     // Video 12
     {
-        categories: ['all', 'youtube'],
+        categories: ['all', 'shorts'],
         type: 'horizontal',
         content: `
             <button class="video-facade" type="button" data-wistia-id="406or55x14" aria-label="Play portfolio video">
@@ -182,7 +182,7 @@ const allProjects = [
 
     // Video 13
     {
-        categories: ['all', 'youtube'],
+        categories: ['all', 'documentaries'],
         type: 'horizontal',
         content: `
             <button class="video-facade" type="button" data-wistia-id="cstgmadioi" aria-label="Play portfolio video">
@@ -194,7 +194,7 @@ const allProjects = [
 
     // Video 14
     {
-        categories: ['all', 'youtube'],
+        categories: ['all', 'shorts'],
         type: 'horizontal',
         content: `
             <button class="video-facade" type="button" data-wistia-id="dbbn6z6jjk" aria-label="Play portfolio video">
@@ -206,7 +206,7 @@ const allProjects = [
 
     // Video 15
     {
-        categories: ['all', 'youtube'],
+        categories: ['all', 'essays'],
         type: 'horizontal',
         content: `
             <button class="video-facade" type="button" data-wistia-id="4k5p6sjhd7" aria-label="Play portfolio video">
@@ -218,7 +218,7 @@ const allProjects = [
 
     // Video 16
     {
-        categories: ['all', 'youtube'],
+        categories: ['all', 'talking-head-motion'],
         type: 'horizontal',
         content: `
             <button class="video-facade" type="button" data-wistia-id="uni6my2jzd" aria-label="Play portfolio video">
@@ -230,7 +230,7 @@ const allProjects = [
 
     // Video 17
     {
-        categories: ['all', 'youtube'],
+        categories: ['all', 'essays'],
         type: 'horizontal',
         content: `
             <button class="video-facade" type="button" data-wistia-id="5oswhc6zhj" aria-label="Play portfolio video">
@@ -242,7 +242,7 @@ const allProjects = [
 
     // Video 18
     {
-        categories: ['all', 'youtube'],
+        categories: ['all', 'talking-head-motion'],
         type: 'horizontal',
         content: `
             <button class="video-facade" type="button" data-wistia-id="y43pz9lezv" aria-label="Play portfolio video">
@@ -254,7 +254,7 @@ const allProjects = [
 
     // Video 19
     {
-        categories: ['all', 'youtube'],
+        categories: ['all', 'essays'],
         type: 'horizontal',
         content: `
             <button class="video-facade" type="button" data-wistia-id="frzqz0a5fa" aria-label="Play portfolio video">
@@ -266,7 +266,7 @@ const allProjects = [
 
     // Video 20
     {
-        categories: ['all', 'youtube'],
+        categories: ['all', 'documentaries'],
         type: 'horizontal',
         content: `
             <button class="video-facade" type="button" data-wistia-id="8ufr08olrf" aria-label="Play portfolio video">
@@ -278,7 +278,7 @@ const allProjects = [
 
     // Video 21
     {
-        categories: ['all', 'youtube'],
+        categories: ['all', 'talking-head-motion'],
         type: 'horizontal',
         content: `
             <button class="video-facade" type="button" data-wistia-id="rmktfrlg68" aria-label="Play portfolio video">
