@@ -21,7 +21,7 @@
     <meta name="twitter:image" content="https://ahmedtarekve.online/og-image.png">
     <meta name="twitter:image:alt" content="Ahmed Tarek, retention-driven video editor and content creator">
     <link rel="icon" type="image/png" href="favicon.png">
-    <link rel="stylesheet" href="style.css?v=8">
+    <link rel="stylesheet" href="style.css?v=9">
     <link rel="stylesheet" href="chat.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -682,7 +682,17 @@
 
     </script>
 
+    <!-- Thumbnail lightbox -->
+    <div class="thumb-lightbox" id="thumbLightbox" role="dialog" aria-modal="true" aria-label="Thumbnail preview" hidden>
+        <button class="thumb-lightbox-close" id="thumbLightboxClose" type="button" aria-label="Close preview"><i class="fas fa-times"></i></button>
+        <button class="thumb-lightbox-nav prev" id="thumbLightboxPrev" type="button" aria-label="Previous thumbnail"><i class="fas fa-chevron-left"></i></button>
+        <img id="thumbLightboxImg" alt="">
+        <button class="thumb-lightbox-nav next" id="thumbLightboxNext" type="button" aria-label="Next thumbnail"><i class="fas fa-chevron-right"></i></button>
+        <p class="thumb-lightbox-count" id="thumbLightboxCount" aria-hidden="true"></p>
+    </div>
+
     <script src="video-facade.js?v=2"></script>
     <script src="chat.js"></script>
+    <script src="thumb-lightbox.js?v=1"></script>
 </body>
 </html>
