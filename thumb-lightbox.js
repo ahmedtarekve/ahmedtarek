@@ -87,6 +87,22 @@
         } else if (event.key === 'ArrowRight') {
             event.preventDefault();
             show(index + 1);
+        } else if (event.key === 'Tab') {
+            // Keep Tab inside the dialog: the page behind it is not reachable
+            // while the preview is open.
+            var order = [btnClose, btnPrev, btnNext];
+            var first = order[0];
+            var last = order[order.length - 1];
+            if (order.indexOf(document.activeElement) === -1) {
+                event.preventDefault();
+                first.focus();
+            } else if (event.shiftKey && document.activeElement === first) {
+                event.preventDefault();
+                last.focus();
+            } else if (!event.shiftKey && document.activeElement === last) {
+                event.preventDefault();
+                first.focus();
+            }
         }
     });
 })();
