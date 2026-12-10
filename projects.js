@@ -89,8 +89,8 @@ const allProjects = [
         categories: ['all', 'youtube'],
         type: 'horizontal',
         content: `
-            <button class="video-facade" type="button" data-wistia-id="fqxv163bbz" aria-label="Play portfolio video">
-                <img src="posters/fqxv163bbz.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+            <button class="video-facade" type="button" data-wistia-id="gmv249blvf" aria-label="Play portfolio video">
+                <img src="posters/gmv249blvf.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
                 <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
             </button>
         `
@@ -101,8 +101,8 @@ const allProjects = [
         categories: ['all', 'youtube'],
         type: 'horizontal',
         content: `
-            <button class="video-facade" type="button" data-wistia-id="gmv249blvf" aria-label="Play portfolio video">
-                <img src="posters/gmv249blvf.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+            <button class="video-facade" type="button" data-wistia-id="fqxv163bbz" aria-label="Play portfolio video">
+                <img src="posters/fqxv163bbz.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
                 <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
             </button>
         `
@@ -137,8 +137,8 @@ const allProjects = [
         categories: ['all', 'youtube'],
         type: 'horizontal',
         content: `
-            <button class="video-facade" type="button" data-wistia-id="bbftrbwlvt" aria-label="Play portfolio video">
-                <img src="posters/bbftrbwlvt.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+            <button class="video-facade" type="button" data-wistia-id="21k7u1z5i9" aria-label="Play portfolio video">
+                <img src="posters/21k7u1z5i9.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
                 <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
             </button>
         `
@@ -161,8 +161,8 @@ const allProjects = [
         categories: ['all', 'youtube'],
         type: 'horizontal',
         content: `
-            <button class="video-facade" type="button" data-wistia-id="406or55x14" aria-label="Play portfolio video">
-                <img src="posters/406or55x14.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+            <button class="video-facade" type="button" data-wistia-id="bbftrbwlvt" aria-label="Play portfolio video">
+                <img src="posters/bbftrbwlvt.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
                 <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
             </button>
         `
@@ -173,8 +173,8 @@ const allProjects = [
         categories: ['all', 'youtube'],
         type: 'horizontal',
         content: `
-            <button class="video-facade" type="button" data-wistia-id="4k5p6sjhd7" aria-label="Play portfolio video">
-                <img src="posters/4k5p6sjhd7.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+            <button class="video-facade" type="button" data-wistia-id="406or55x14" aria-label="Play portfolio video">
+                <img src="posters/406or55x14.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
                 <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
             </button>
         `
@@ -209,8 +209,8 @@ const allProjects = [
         categories: ['all', 'youtube'],
         type: 'horizontal',
         content: `
-            <button class="video-facade" type="button" data-wistia-id="5oswhc6zhj" aria-label="Play portfolio video">
-                <img src="posters/5oswhc6zhj.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+            <button class="video-facade" type="button" data-wistia-id="4k5p6sjhd7" aria-label="Play portfolio video">
+                <img src="posters/4k5p6sjhd7.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
                 <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
             </button>
         `
@@ -233,8 +233,8 @@ const allProjects = [
         categories: ['all', 'youtube'],
         type: 'horizontal',
         content: `
-            <button class="video-facade" type="button" data-wistia-id="21k7u1z5i9" aria-label="Play portfolio video">
-                <img src="posters/21k7u1z5i9.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+            <button class="video-facade" type="button" data-wistia-id="5oswhc6zhj" aria-label="Play portfolio video">
+                <img src="posters/5oswhc6zhj.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
                 <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
             </button>
         `
