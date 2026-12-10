@@ -82,7 +82,7 @@
     },
     {
       id: 'pricing',
-      terms: [['price', 4], ['pricing', 4], ['cost', 4], ['how much', 6], ['rate', 3], ['charge', 3], ['expensive', 3], ['cheap', 3], ['budget', 3], ['fee', 3]],
+      terms: [['price', 4], ['pricing', 4], ['cost', 4], ['how much', 9], ['rate', 3], ['charge', 3], ['expensive', 3], ['cheap', 3], ['budget', 3], ['fee', 3]],
       ar: [['سعر', 4], ['اسعار', 4], ['تكلفه', 4], ['تكاليف', 4], ['بكام', 6], ['كام', 3], ['فلوس', 3], ['مبلغ', 3], ['رخيص', 3], ['غالي', 3], ['ميزانيه', 3], ['قيمه', 2]],
       reply: 'No fixed prices. Every project is priced on its own: length, how much footage there is, and how much scripting and packaging you need. Send the brief and you get a real number.',
       replyAr: 'مفيش أسعار ثابتة. كل مشروع بيتسعّر لوحده: الطول، قد إيه فيه فوتاج، وقد إيه محتاج سكريبت وتغليف. ابعت البريّف وهتاخد رقم حقيقي.',
@@ -168,15 +168,15 @@
       replyAr: 'هكلمك قريب. البريّف موجود على صفحة المشروع وقت ما تحب.'
     },
     {
-      /* The one honest answer to "do you work in Arabic?": the widget
-         can talk Arabic, but which language Ahmed edits in is his call,
-         so the visitor gets a direct line instead of a guess. */
+      /* "Do you work in Arabic?" - a straight yes: he edits Arabic
+         content, and other languages too. */
       id: 'language',
-      terms: [['arabic', 4], ['in arabic', 4], ['language', 3], ['languages', 3], ['english', 2]],
+      terms: [['arabic', 6], ['in arabic', 6], ['arabic video', 3], ['arabic videos', 3], ['arabic content', 3], ['language', 3], ['languages', 3], ['english', 2]],
       ar: [['عربي', 5], ['بالعربي', 5], ['العربي', 5], ['لغه', 3], ['لغات', 3], ['انجليزي', 3]],
-      reply: 'I read and write Arabic fine, so ask me in either language. Which language Ahmed edits a video in is his call, not something I want to guess at: message him on WhatsApp or Telegram and he will answer straight away.',
-      replyAr: 'أنا بفهم عربي عادي، وتقدر تسألني بالعربي أو بالإنجليزي. أما لغة الفيديوهات نفسها، دي حاجة أحمد يأكدها لك بنفسه، ومش هخمّن فيها: كلمه على واتساب أو تليجرام وهيرد عليك على طول.',
-      direct: true
+      reply: 'Yes. Ahmed edits Arabic content, and other languages too, so send the footage in whichever language you have.',
+      replyAr: 'أيوه، أحمد بيعمل مونتاج لمحتوى عربي ولغات تانية كمان، فابعت الفوتاج باللغة اللي عندك.',
+      cta: { label: 'Open the project form', href: 'order.html' },
+      ctaAr: { label: 'افتح فورم المشروع', href: 'order.html' }
     }
   ];
 
