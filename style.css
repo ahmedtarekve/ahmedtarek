@@ -1869,6 +1869,18 @@ input[type="number"] {
     border-color: #25d366;
 }
 
+/* Brand marks are inline SVG, so a slow or blocked icon font can never leave
+   the WhatsApp and Telegram buttons as empty circles. */
+.nav-icon svg,
+.cta-icon svg,
+.social-icon svg {
+    height: 1em;
+    width: auto;
+    display: block;
+    fill: currentColor;
+    pointer-events: none;
+}
+
 /* Telegram keeps its own brand colour so the two icons read apart at 34px */
 .nav-icon.tg {
     border-color: rgba(34, 158, 217, 0.45);
