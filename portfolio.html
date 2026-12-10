@@ -72,10 +72,6 @@
             var grid = document.getElementById('full-grid');
             var title = document.getElementById('category-title');
 
-            var stored = null;
-            try { stored = localStorage.getItem('portfolioCategory'); } catch (e) {}
-            var current = CATEGORIES.some(function (c) { return c.key === stored; }) ? stored : 'all';
-
             var buttons = CATEGORIES.map(function (cat) {
                 var btn = document.createElement('button');
                 btn.type = 'button';
@@ -88,7 +84,6 @@
             });
 
             function select(key) {
-                current = key;
                 var items = allProjects.filter(function (p) {
                     return key === 'all' || (p.categories && p.categories.indexOf(key) !== -1);
                 });
@@ -105,8 +100,6 @@
                 });
 
                 title.textContent = 'Showing: ' + label + ' (' + items.length + (items.length === 1 ? ' video)' : ' videos)');
-
-                try { localStorage.setItem('portfolioCategory', key); } catch (e) {}
             }
 
             // Arrow keys move along the pill row; Enter or Space picks the focused one.
@@ -123,7 +116,7 @@
                 buttons[next].focus();
             });
 
-            select(current);
+            select('all');
         })();
     </script>
     <script src="video-facade.js?v=2"></script>
