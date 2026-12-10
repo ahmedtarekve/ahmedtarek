@@ -1965,12 +1965,24 @@ input[type="number"] {
     display: none;
 }
 
+.thumb-lightbox-stage {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 24px;
+    overflow: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
 .thumb-lightbox img {
     display: block;
     width: auto;
     height: auto;
     max-width: min(1280px, 92vw);
     max-height: 84vh;
+    margin: auto;
     border-radius: 12px;
     box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);
 }
@@ -2040,14 +2052,17 @@ body.thumb-lightbox-open {
 }
 
 @media (max-width: 600px) {
-    .thumb-lightbox {
-        padding: 12px;
+    .thumb-lightbox-stage {
+        padding: 0;
     }
 
+    /* On a phone the image runs wider than the screen so it is genuinely
+       bigger than the card; the stage pans sideways to read all of it. */
     .thumb-lightbox img {
-        max-width: 94vw;
-        max-height: 76vh;
-        border-radius: 10px;
+        width: 165vw;
+        max-width: none;
+        max-height: none;
+        border-radius: 0;
     }
 
     .thumb-lightbox-close {

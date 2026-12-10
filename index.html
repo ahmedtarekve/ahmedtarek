@@ -684,9 +684,11 @@
 
     <!-- Thumbnail lightbox -->
     <div class="thumb-lightbox" id="thumbLightbox" role="dialog" aria-modal="true" aria-label="Thumbnail preview" hidden>
+        <div class="thumb-lightbox-stage" id="thumbLightboxStage">
+            <img id="thumbLightboxImg" alt="">
+        </div>
         <button class="thumb-lightbox-close" id="thumbLightboxClose" type="button" aria-label="Close preview"><i class="fas fa-times"></i></button>
         <button class="thumb-lightbox-nav prev" id="thumbLightboxPrev" type="button" aria-label="Previous thumbnail"><i class="fas fa-chevron-left"></i></button>
-        <img id="thumbLightboxImg" alt="">
         <button class="thumb-lightbox-nav next" id="thumbLightboxNext" type="button" aria-label="Next thumbnail"><i class="fas fa-chevron-right"></i></button>
         <p class="thumb-lightbox-count" id="thumbLightboxCount" aria-hidden="true"></p>
     </div>

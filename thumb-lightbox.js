@@ -6,6 +6,7 @@
 
     var row = document.getElementById('thumbRow');
     var box = document.getElementById('thumbLightbox');
+    var stage = document.getElementById('thumbLightboxStage');
     if (!row || !box) return;
 
     var img = document.getElementById('thumbLightboxImg');
