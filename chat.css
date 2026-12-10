@@ -7,7 +7,7 @@
 .at-chat,
 .at-chat * {
     box-sizing: border-box;
-    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Tahoma, 'Noto Sans Arabic', Roboto, sans-serif;
 }
 
 .at-chat {
@@ -258,6 +258,49 @@
     background: var(--at-gradient);
     color: #17110a;
     border-color: transparent;
+}
+
+/* A message can carry more than one link: when the widget cannot answer
+   it offers WhatsApp, Telegram and the form together. */
+.at-chat-ctas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 7px;
+}
+
+.at-chat-ctas .at-chat-cta {
+    margin-top: 0;
+}
+
+.at-chat-cta-wa {
+    border-color: rgba(37, 211, 102, 0.45);
+    background: rgba(37, 211, 102, 0.12);
+    color: #25d366;
+}
+
+.at-chat-cta-wa:hover {
+    background: #25d366;
+    border-color: transparent;
+    color: #06240f;
+}
+
+.at-chat-cta-tg {
+    border-color: rgba(34, 158, 217, 0.45);
+    background: rgba(34, 158, 217, 0.12);
+    color: #229ed9;
+}
+
+.at-chat-cta-tg:hover {
+    background: #229ed9;
+    border-color: transparent;
+    color: #041a24;
+}
+
+/* Arabic answers: bubbles carry dir="auto", so keep the text on the side
+   its direction starts from. */
+.at-chat-bubble[dir="rtl"] {
+    text-align: right;
 }
 
 /* ---- Typing indicator ---- */
