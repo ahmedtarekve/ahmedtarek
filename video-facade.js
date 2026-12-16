@@ -6,6 +6,7 @@
     'use strict';
 
     var SOURCES = {
+        "wc9px3ta86": "https://embed-ssl.wistia.com/deliveries/cbaff5ef9c80668c379143be3ce9a71b6599cb1f.bin",
         "fqxv163bbz": "https://embed-ssl.wistia.com/deliveries/c477c6a231b872050d326fd5f6a70c6e4bb8e1f1.bin",
         "hj3b7jyhnn": "https://embed-ssl.wistia.com/deliveries/7bd6077d67b4d8b8b4d32e3709dec9129c9c35d3.bin",
         "406or55x14": "https://embed-ssl.wistia.com/deliveries/d313fc2413e317ca0b092e52ee70f15d3e8a3fea.bin",
