@@ -72,18 +72,6 @@ const allProjects = [
         `
     },
 
-    // Video 3
-    {
-        categories: ['all', 'brand-film'],
-        type: 'horizontal',
-        content: `
-            <button class="video-facade" type="button" data-wistia-id="liotij8p16" aria-label="Play portfolio video">
-                <img src="posters/liotij8p16.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
-                <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
-            </button>
-        `
-    },
-
     // Video 4
     {
         categories: ['all', 'documentaries'],
