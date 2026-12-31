@@ -41,6 +41,18 @@ const allProjects = [
         categories: ['all'],
         type: 'horizontal',
         content: `
+            <button class="video-facade" type="button" data-wistia-id="lkmfcstwkx" aria-label="Play portfolio video">
+                <img src="posters/lkmfcstwkx.jpg" alt="" width="800" height="450" loading="lazy" decoding="async">
+                <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
+            </button>
+        `
+    },
+
+    // Previous featured video (no category picked yet; shows under All Projects)
+    {
+        categories: ['all'],
+        type: 'horizontal',
+        content: `
             <button class="video-facade" type="button" data-wistia-id="wc9px3ta86" aria-label="Play portfolio video">
                 <img src="posters/wc9px3ta86.jpg" alt="" width="800" height="343" loading="lazy" decoding="async">
                 <span class="video-facade-play" aria-hidden="true"><i class="fas fa-play"></i></span>
