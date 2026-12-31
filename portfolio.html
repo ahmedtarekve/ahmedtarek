@@ -35,15 +35,12 @@
                 <h2 style="color: #f59e0b; font-size: 2rem; font-weight: 800; margin: 0; display: flex; align-items: center; gap: 12px;">
                     <i class="fas fa-folder-open"></i> Full Video Portfolio
                 </h2>
-                <p id="category-title" aria-live="polite" style="color: #9ca3af; margin: 6px 0 0; font-size: 0.95rem; font-weight: 500;">Showing: All Projects</p>
             </div>
             
             <a href="index.html#portfolio" class="btn-secondary" style="border-color: #f59e0b; color: #f59e0b;">
                 <i class="fas fa-arrow-left"></i> Back to Home
             </a>
         </div>
-
-        <div class="portfolio-filters" id="portfolio-filters" role="group" aria-label="Filter portfolio by category"></div>
 
         <div class="portfolio-grid" id="full-grid">
         </div>
@@ -59,64 +56,11 @@
 
     <script>
         (function () {
-            var CATEGORIES = [
-                { key: 'all', label: 'All Projects' },
-                { key: 'brand-film', label: 'Brand & Film' },
-                { key: 'documentaries', label: 'Documentaries & Explainers' },
-                { key: 'essays', label: 'Essays' },
-                { key: 'shorts', label: 'Shorts & Social' },
-                { key: 'talking-head-motion', label: 'Talking Head & Motion' }
-            ];
-
-            var filterBar = document.getElementById('portfolio-filters');
             var grid = document.getElementById('full-grid');
-            var title = document.getElementById('category-title');
 
-            var buttons = CATEGORIES.map(function (cat) {
-                var btn = document.createElement('button');
-                btn.type = 'button';
-                btn.className = 'filter-pill';
-                btn.setAttribute('data-filter', cat.key);
-                btn.textContent = cat.label;
-                btn.addEventListener('click', function () { select(cat.key); });
-                filterBar.appendChild(btn);
-                return btn;
-            });
-
-            function select(key) {
-                var items = allProjects.filter(function (p) {
-                    return key === 'all' || (p.categories && p.categories.indexOf(key) !== -1);
-                });
-
-                grid.innerHTML = items.map(function (p) {
-                    return '<div class="portfolio-item ' + p.type + '">' + p.content + '</div>';
-                }).join('');
-
-                var label = 'All Projects';
-                buttons.forEach(function (btn, i) {
-                    var on = CATEGORIES[i].key === key;
-                    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-                    if (on) label = CATEGORIES[i].label;
-                });
-
-                title.textContent = 'Showing: ' + label + ' (' + items.length + (items.length === 1 ? ' video)' : ' videos)');
-            }
-
-            // Arrow keys move along the pill row; Enter or Space picks the focused one.
-            filterBar.addEventListener('keydown', function (event) {
-                var i = buttons.indexOf(document.activeElement);
-                if (i === -1) return;
-                var next = null;
-                if (event.key === 'ArrowRight') next = (i + 1) % buttons.length;
-                else if (event.key === 'ArrowLeft') next = (i - 1 + buttons.length) % buttons.length;
-                else if (event.key === 'Home') next = 0;
-                else if (event.key === 'End') next = buttons.length - 1;
-                if (next === null) return;
-                event.preventDefault();
-                buttons[next].focus();
-            });
-
-            select('all');
+            grid.innerHTML = allProjects.map(function (p) {
+                return '<div class="portfolio-item ' + p.type + '">' + p.content + '</div>';
+            }).join('');
         })();
     </script>
     <script src="video-facade.js?v=3"></script>
